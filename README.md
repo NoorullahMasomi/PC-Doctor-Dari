@@ -17,7 +17,7 @@
 
 - اندازه فایل: کمتر از ۱ میگابایت
 - برای ویندوز ۱۰ و ویندوز ۱۱
-- به انترنت و برنامه دیگری نیاز ندارد
+- به برنامه دیگری نیاز ندارد؛ انترنت فقط برای نصب درایورها، فعال‌سازی و به‌روزرسانی لازم است
 - **به‌روزرسانی خودکار:** از نسخه ۱.۱.۰ به بعد، وقتی نسخه جدید بیاید، برنامه خودش پیام می‌دهد و با یک کلیک نصب می‌کند.
 
 ## نصب
@@ -44,6 +44,8 @@
 ## همه امکانات
 
 - **بررسی کامل با یک کلیک (۱۴ بخش)**: معلومات کمپیوتر و ویندوز، پروسسر (آزمایش فشار)، رم، هارد دیسک و SSD (سلامت و سرعت)، کارت گرافیک و مانیتور، بتری (سلامت و گزارش بتری ویندوز)، شبکه و انترنت، **وای‌فای و بلوتوث**، درجه حرارت، دستگاه‌ها، **درایورها**، **ویندوز ۱۱ و چیپ TPM**، امنیت ویندوز، سرعت و پاکی سیستم
+- **پیدا کردن و نصب درایورها (نو در ۱.۲.۰)**: درایورهای گم‌شده را پیدا می‌کند و از Windows Update نصب می‌کند، همه با هم یا یکی یکی
+- **فعال کردن ویندوز و آفیس (نو در ۱.۲.۰)**: وضعیت لایسنس را نشان می‌دهد و با لایسنس یا کلید اصلی خود شما فعال می‌کند
 - **آزمایش‌های عمیق**: آزمایش عمیق رم، اسکن سریع و کامل سطح دیسک (پیدا کردن بخش‌های خراب)
 - **آزمایش‌های دستی**: کیبورد، ماوس و تچ‌پد، صفحه نمایش (نقطه خراب)، سپیکر چپ و راست، مایکروفون، کمره، **پورت‌های USB**
 - **مشوره خرید**: جواب ساده، کارت شناسایی کمپیوتر، کارهای مناسب، قیمت تخمینی، سوال‌هایی برای فروشنده
@@ -95,6 +97,7 @@
 - [Download PcDoctor-Setup.exe](https://github.com/NoorullahMasomi/PC-Doctor-Dari/releases/latest/download/PcDoctor-Setup.exe) — Windows 10/11, under 1 MB, per-user install (no admin).
 - [Download PcDoctor.msi](https://github.com/NoorullahMasomi/PC-Doctor-Dari/releases/latest/download/PcDoctor.msi) — for companies: all-users install, silent install (`msiexec /i PcDoctor.msi /qn REPORTFOLDER="\\server\PcDoctor" AUTOSEND=1 LANGUAGE=en`), Group Policy settings.
 - 14 automatic checks (incl. Windows 11/TPM, drivers, Wi-Fi/Bluetooth, battery report), deep RAM test, disk surface scan, 7 hand tests, buying advice, history, company dashboard, headless scan (`PcDoctor.exe --scan --send`), JSON/CSV/HTML reports.
+- New in 1.2.0: find and install missing drivers from Windows Update (all together or one by one), and see the Windows and Office license status and activate with your own genuine license or key.
 - From version 1.1.0 the app tells users when a new version is out and installs it with one click.
 - The files are not code-signed yet, so Windows SmartScreen may warn: click **More info → Run anyway**. The SHA-256 checksum of each file is on the release page.
 - Free to download, use and share. See [LICENSE.txt](LICENSE.txt).
